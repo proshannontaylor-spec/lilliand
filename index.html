@@ -1,0 +1,2644 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Lillian | Reverse Recruiter - Land Your Dream $200K+ Job</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Reverse recruiter for senior professionals. Lillian personally places you into hidden $200K to $800K roles at elite companies without applying online."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <!-- AOS Scroll Animation Library -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+  />
+
+  <style>
+    :root {
+      --bg: #050816;
+      --bg-alt: #060b22;
+      --bg-soft: #0b1029;
+      --primary: #6366f1;
+      --primary-soft: #e0e7ff;
+      --accent: #f97316;
+      --accent-soft: #ffedd5;
+      --card-bg: #0f172a;
+      --border-soft: rgba(148, 163, 184, 0.3);
+      --text-main: #f9fafb;
+      --text-muted: #9ca3af;
+      --text-soft: #cbd5f5;
+      --danger: #ef4444;
+      --success: #22c55e;
+      --shadow-soft: 0 24px 60px rgba(15, 23, 42, 0.9);
+      --radius-lg: 24px;
+      --radius-md: 18px;
+      --transition-fast: 0.2s ease;
+      --transition-med: 0.35s ease;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top left, #1e293b 0, transparent 55%),
+        radial-gradient(circle at bottom right, #4c1d95 0, transparent 55%),
+        radial-gradient(circle at center, #020617 0, #020617 55%, #000 100%);
+      color: var(--text-main);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    button {
+      font-family: inherit;
+    }
+
+    /* Preloader */
+
+    #preloader {
+      position: fixed;
+      inset: 0;
+      background: radial-gradient(circle at top, #111827, #020617);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      z-index: 9999;
+      transition: opacity 0.6s ease, visibility 0.6s ease;
+    }
+
+    #preloader.hidden {
+      opacity: 0;
+      visibility: hidden;
+    }
+
+    .loader-ring {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      border: 4px solid rgba(148, 163, 184, 0.3);
+      border-top-color: var(--accent);
+      border-right-color: var(--primary);
+      animation: spin 1.1s linear infinite;
+      margin-bottom: 18px;
+    }
+
+    .loader-text {
+      font-size: 15px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .loader-dot {
+      display: inline-block;
+      width: 4px;
+      height: 4px;
+      border-radius: 999px;
+      background: var(--accent);
+      margin-left: 6px;
+      animation: pulse 1.3s ease-in-out infinite;
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes pulse {
+      0%,
+      100% {
+        transform: scale(1);
+        opacity: 0.4;
+      }
+      50% {
+        transform: scale(1.7);
+        opacity: 1;
+      }
+    }
+
+    /* Layout */
+
+    .nav-blur-bg {
+      position: fixed;
+      inset: 0;
+      backdrop-filter: blur(20px);
+      background: rgba(15, 23, 42, 0.7);
+      z-index: 8;
+      display: none;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(16px);
+      background: linear-gradient(
+        to bottom,
+        rgba(15, 23, 42, 0.95),
+        rgba(15, 23, 42, 0.75),
+        transparent
+      );
+      border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    .section {
+      padding: 84px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 42px;
+    }
+
+    .section-kicker {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--accent-soft);
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-size: 32px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .section-subtitle {
+      max-width: 720px;
+      margin: 0 auto;
+      color: var(--text-muted);
+      font-size: 15px;
+    }
+
+    /* Navbar */
+
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 0;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      border: 2px solid rgba(248, 250, 252, 0.8);
+      overflow: hidden;
+      box-shadow: 0 12px 35px rgba(15, 23, 42, 0.85);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .brand-name {
+      font-size: 17px;
+      font-weight: 600;
+    }
+
+    .brand-tagline {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 14px;
+    }
+
+    .nav-links a {
+      color: var(--text-soft);
+      position: relative;
+      padding-bottom: 4px;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      background: linear-gradient(to right, var(--accent), var(--primary));
+      transition: width var(--transition-med);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-email {
+      font-size: 12px;
+      color: var(--accent-soft);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border-radius: 999px;
+      padding: 9px 16px;
+      font-size: 13px;
+      font-weight: 500;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform var(--transition-fast),
+        box-shadow var(--transition-fast),
+        background-color var(--transition-fast),
+        border-color var(--transition-fast),
+        color var(--transition-fast);
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--primary));
+      color: white;
+      box-shadow: 0 14px 40px rgba(249, 115, 22, 0.4);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 20px 50px rgba(129, 140, 248, 0.45);
+    }
+
+    .btn-ghost {
+      border-color: rgba(148, 163, 184, 0.5);
+      background: rgba(15, 23, 42, 0.8);
+      color: var(--text-soft);
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--primary);
+      background: rgba(30, 64, 175, 0.35);
+      box-shadow: 0 8px 25px rgba(30, 64, 175, 0.45);
+    }
+
+    .nav-toggle {
+      display: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.6);
+      background: rgba(15, 23, 42, 0.9);
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .nav-toggle span,
+    .nav-toggle span::before,
+    .nav-toggle span::after {
+      display: block;
+      width: 16px;
+      height: 2px;
+      border-radius: 999px;
+      background: #e5e7eb;
+      position: relative;
+      transition: transform 0.25s ease, opacity 0.25s ease;
+    }
+
+    .nav-toggle span::before,
+    .nav-toggle span::after {
+      content: "";
+      position: absolute;
+      left: 0;
+    }
+
+    .nav-toggle span::before {
+      top: -5px;
+    }
+
+    .nav-toggle span::after {
+      top: 5px;
+    }
+
+    .nav-toggle.open span {
+      transform: rotate(45deg);
+    }
+
+    .nav-toggle.open span::before {
+      transform: rotate(-90deg) translateX(-5px);
+    }
+
+    .nav-toggle.open span::after {
+      opacity: 0;
+    }
+
+    @media (max-width: 880px) {
+      .nav-links,
+      .nav-actions {
+        display: none;
+      }
+
+      .nav-toggle {
+        display: inline-flex;
+      }
+
+      .nav-mobile-open .nav-blur-bg {
+        display: block;
+      }
+
+      .nav-mobile {
+        position: fixed;
+        top: 64px;
+        right: 18px;
+        left: 18px;
+        background: rgba(15, 23, 42, 0.98);
+        border-radius: 24px;
+        border: 1px solid rgba(148, 163, 184, 0.4);
+        box-shadow: 0 24px 70px rgba(15, 23, 42, 1);
+        padding: 18px 20px 14px;
+        display: none;
+        flex-direction: column;
+        gap: 16px;
+        z-index: 40;
+      }
+
+      .nav-mobile-open .nav-mobile {
+        display: flex;
+      }
+
+      .nav-mobile a {
+        padding: 6px 0;
+        font-size: 14px;
+        color: var(--text-soft);
+      }
+
+      .nav-mobile .nav-email {
+        font-size: 13px;
+        margin-top: 4px;
+        color: var(--accent-soft);
+      }
+
+      .nav-mobile .btn {
+        width: 100%;
+        justify-content: center;
+      }
+    }
+
+    /* Hero */
+
+    #hero {
+      padding: 88px 0 72px;
+    }
+
+    .hero-inner {
+      display: grid;
+      grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 10px 4px 4px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.6);
+      margin-bottom: 14px;
+      font-size: 11px;
+      color: var(--text-soft);
+    }
+
+    .hero-kicker-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 30% 0, #f97316, #4f46e5);
+      box-shadow: 0 0 25px rgba(249, 115, 22, 0.8);
+      font-size: 13px;
+    }
+
+    .hero-title {
+      font-size: 40px;
+      line-height: 1.16;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .hero-title span.highlight {
+      background: linear-gradient(120deg, #f97316, #fb7185, #38bdf8);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-subtitle {
+      font-size: 16px;
+      color: var(--text-soft);
+      margin-bottom: 16px;
+      max-width: 540px;
+    }
+
+    .hero-bullets {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 12px 28px;
+      margin-bottom: 20px;
+    }
+
+    .hero-bullet {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .hero-bullet-icon {
+      width: 18px;
+      height: 18px;
+      border-radius: 999px;
+      background: rgba(22, 163, 74, 0.12);
+      border: 1px solid rgba(22, 163, 74, 0.7);
+      color: #4ade80;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+
+    .hero-trust {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .hero-stars {
+      color: #facc15;
+      font-size: 13px;
+    }
+
+    .hero-email {
+      font-size: 13px;
+      color: var(--accent-soft);
+    }
+
+    .hero-right {
+      position: relative;
+    }
+
+    .hero-photo-wrapper {
+      position: relative;
+      width: 100%;
+      max-width: 360px;
+      margin-left: auto;
+      margin-right: auto;
+      border-radius: 999px;
+      padding: 6px;
+      background: radial-gradient(circle at 10% 0, #f97316, #4f46e5);
+      box-shadow: 0 35px 80px rgba(15, 23, 42, 1);
+      animation: floatHero 6s ease-in-out infinite;
+    }
+
+    .hero-photo-inner {
+      border-radius: 999px;
+      overflow: hidden;
+      border: 3px solid rgba(15, 23, 42, 0.9);
+    }
+
+    .hero-photo-inner img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      transform: scale(1.02);
+    }
+
+    .hero-badge {
+      position: absolute;
+      left: -28px;
+      top: 28px;
+      padding: 10px 14px;
+      border-radius: 18px;
+      background: rgba(15, 23, 42, 0.94);
+      border: 1px solid rgba(129, 140, 248, 0.8);
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 1);
+      font-size: 11px;
+      max-width: 170px;
+    }
+
+    .hero-badge span {
+      display: block;
+    }
+
+    .hero-badge-label {
+      color: var(--text-muted);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 2px;
+    }
+
+    .hero-badge-value {
+      font-weight: 600;
+      font-size: 13px;
+    }
+
+    .hero-badge-sub {
+      color: var(--text-muted);
+      font-size: 10px;
+    }
+
+    .hero-pill-bottom {
+      position: absolute;
+      right: -16px;
+      bottom: 36px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.96);
+      border: 1px solid rgba(248, 250, 252, 0.25);
+      font-size: 11px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 1);
+    }
+
+    .hero-pill-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: #22c55e;
+      box-shadow: 0 0 18px rgba(34, 197, 94, 0.7);
+    }
+
+    @keyframes floatHero {
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-10px);
+      }
+    }
+
+    @media (max-width: 880px) {
+      #hero {
+        padding-top: 72px;
+      }
+
+      .hero-inner {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .hero-title {
+        font-size: 32px;
+      }
+
+      .hero-subtitle {
+        font-size: 15px;
+      }
+
+      .hero-photo-wrapper {
+        max-width: 290px;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .hero-badge {
+        left: -4px;
+        top: 18px;
+      }
+
+      .hero-pill-bottom {
+        right: 0;
+        bottom: -10px;
+      }
+
+      .hero-bullets {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Trusted by */
+
+    #trusted {
+      padding: 30px 0 52px;
+    }
+
+    .trusted-inner {
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      background: radial-gradient(circle at top left, #020617, #020617);
+      box-shadow: 0 20px 55px rgba(15, 23, 42, 0.95);
+      padding: 10px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .trusted-label {
+      font-size: 12px;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .trusted-label span.dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: linear-gradient(to right, #f97316, #22c55e);
+      box-shadow: 0 0 16px rgba(249, 115, 22, 0.8);
+    }
+
+    .trusted-logos {
+      display: flex;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      gap: 22px;
+      padding-bottom: 6px;
+      scrollbar-width: none;
+    }
+
+    .trusted-logos::-webkit-scrollbar {
+      display: none;
+    }
+
+    .trusted-logo-pill {
+      font-size: 12px;
+      color: var(--text-soft);
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.45);
+      white-space: nowrap;
+    }
+
+    /* Problem */
+
+    #problem .problem-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .problem-card {
+      background: radial-gradient(circle at top left, #0b1120, #020617);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-soft);
+      padding: 18px 18px 18px;
+      box-shadow: 0 18px 50px rgba(15, 23, 42, 0.92);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .problem-icon {
+      width: 26px;
+      height: 26px;
+      border-radius: 999px;
+      background: rgba(30, 64, 175, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 10px;
+      font-size: 15px;
+    }
+
+    .problem-title {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .problem-text {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .problem-bullet {
+      font-size: 13px;
+      color: var(--text-soft);
+      margin-top: 6px;
+    }
+
+    .problem-highlight {
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px solid rgba(148, 163, 184, 0.35);
+      font-size: 13px;
+      color: var(--danger);
+      font-weight: 500;
+    }
+
+    .problem-footer {
+      text-align: center;
+      margin-top: 26px;
+      font-size: 15px;
+      color: var(--text-soft);
+    }
+
+    .problem-footer strong {
+      color: var(--accent-soft);
+    }
+
+    @media (max-width: 960px) {
+      #problem .problem-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 720px) {
+      #problem .problem-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* How it works */
+
+    #how-it-works .steps-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+      gap: 28px;
+      align-items: flex-start;
+    }
+
+    .steps-list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .step-card {
+      background: radial-gradient(circle at top left, #020617, #020617);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-soft);
+      padding: 16px 18px;
+      box-shadow: 0 18px 50px rgba(15, 23, 42, 0.92);
+      position: relative;
+    }
+
+    .step-number {
+      position: absolute;
+      top: 14px;
+      right: 18px;
+      font-size: 30px;
+      font-weight: 700;
+      color: rgba(55, 65, 81, 0.8);
+    }
+
+    .step-title {
+      font-size: 17px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .step-meta {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .step-text {
+      font-size: 14px;
+      color: var(--text-soft);
+      margin-bottom: 8px;
+    }
+
+    .step-bullets {
+      font-size: 13px;
+      color: var(--text-muted);
+      padding-left: 16px;
+      margin-bottom: 6px;
+    }
+
+    .step-bullets li {
+      list-style: disc;
+      margin-bottom: 3px;
+    }
+
+    .step-highlight {
+      font-size: 13px;
+      color: var(--accent-soft);
+      margin-top: 4px;
+    }
+
+    .steps-summary-card {
+      background: radial-gradient(circle at top left, #1d283a, #020617);
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(129, 140, 248, 0.7);
+      padding: 18px 18px 16px;
+      box-shadow: 0 24px 60px rgba(15, 23, 42, 1);
+    }
+
+    .steps-summary-card h3 {
+      font-size: 17px;
+      margin-bottom: 6px;
+    }
+
+    .steps-summary-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 13px;
+      margin-bottom: 8px;
+    }
+
+    .steps-summary-stats span {
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.6);
+    }
+
+    .steps-summary-text {
+      font-size: 13px;
+      color: var(--text-soft);
+      margin-bottom: 12px;
+    }
+
+    .steps-guarantee {
+      font-size: 12px;
+      color: var(--success);
+    }
+
+    @media (max-width: 960px) {
+      #how-it-works .steps-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Success stories */
+
+    #success .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .case-card {
+      background: radial-gradient(circle at top left, #020617, #020617);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-soft);
+      padding: 16px 16px 14px;
+      box-shadow: 0 20px 60px rgba(15, 23, 42, 0.95);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .case-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .case-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      background: radial-gradient(circle at top, #1e3a8a, #020617);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      color: var(--accent-soft);
+      border: 1px solid rgba(148, 163, 184, 0.6);
+    }
+
+    .case-name {
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .case-role {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .case-tag {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-soft);
+      margin-bottom: 4px;
+    }
+
+    .case-result {
+      font-size: 13px;
+      margin-bottom: 4px;
+      color: var(--text-soft);
+    }
+
+    .case-comp {
+      font-size: 13px;
+      color: var(--accent-soft);
+      margin-bottom: 4px;
+    }
+
+    .case-metrics {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .case-quote {
+      font-size: 12px;
+      color: var(--text-soft);
+      font-style: italic;
+      margin-bottom: 6px;
+    }
+
+    .case-stars {
+      font-size: 12px;
+      color: #facc15;
+    }
+
+    .case-ribbon {
+      position: absolute;
+      top: 12px;
+      right: -40px;
+      background: linear-gradient(135deg, var(--accent), var(--primary));
+      color: white;
+      font-size: 10px;
+      padding: 3px 42px;
+      transform: rotate(35deg);
+      text-align: center;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 1);
+    }
+
+    @media (max-width: 1024px) {
+      #success .cards-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 720px) {
+      #success .cards-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* About */
+
+    #about .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+      gap: 32px;
+      align-items: center;
+    }
+
+    .about-text {
+      font-size: 14px;
+      color: var(--text-soft);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .about-highlight {
+      color: var(--accent-soft);
+      font-weight: 500;
+    }
+
+    .about-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 10px;
+    }
+
+    .about-stat {
+      padding: 10px 12px;
+      border-radius: 16px;
+      background: rgba(15, 23, 42, 0.95);
+      border: 1px solid rgba(148, 163, 184, 0.5);
+      font-size: 13px;
+    }
+
+    .about-photo-frame {
+      max-width: 320px;
+      margin-left: auto;
+      margin-right: auto;
+      background: radial-gradient(circle at top, #22c55e, #0f172a);
+      border-radius: 32px;
+      padding: 6px;
+      box-shadow: 0 28px 70px rgba(15, 23, 42, 1);
+      position: relative;
+    }
+
+    .about-photo-inner {
+      border-radius: 26px;
+      overflow: hidden;
+    }
+
+    .about-photo-inner img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+
+    .about-caption {
+      position: absolute;
+      bottom: 10px;
+      left: 8px;
+      right: 8px;
+      padding: 6px 10px;
+      border-radius: 16px;
+      background: rgba(15, 23, 42, 0.9);
+      font-size: 11px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .about-caption strong {
+      font-weight: 600;
+    }
+
+    @media (max-width: 960px) {
+      #about .about-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Packages */
+
+    #pricing .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .pricing-card {
+      background: radial-gradient(circle at top left, #020617, #020617);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-soft);
+      padding: 18px 18px 16px;
+      box-shadow: 0 20px 60px rgba(15, 23, 42, 0.95);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .pricing-card.primary {
+      border-color: rgba(249, 115, 22, 0.9);
+      box-shadow: 0 26px 70px rgba(249, 115, 22, 0.35);
+      background: radial-gradient(circle at top left, #1e293b, #020617);
+    }
+
+    .pricing-badge {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      font-size: 11px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: rgba(248, 250, 252, 0.06);
+      border: 1px solid rgba(248, 250, 252, 0.2);
+    }
+
+    .pricing-name {
+      font-size: 17px;
+      font-weight: 600;
+    }
+
+    .pricing-price {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--accent-soft);
+    }
+
+    .pricing-meta {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .pricing-list {
+      font-size: 13px;
+      color: var(--text-soft);
+      padding-left: 16px;
+      margin-bottom: 10px;
+    }
+
+    .pricing-list li {
+      list-style: disc;
+      margin-bottom: 3px;
+    }
+
+    .pricing-bottom {
+      margin-top: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .pricing-bottom strong {
+      color: var(--accent-soft);
+    }
+
+    .pricing-cta {
+      margin-top: 8px;
+    }
+
+    @media (max-width: 1024px) {
+      #pricing .pricing-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 720px) {
+      #pricing .pricing-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* FAQ */
+
+    #faq .faq-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+      gap: 24px;
+      align-items: flex-start;
+    }
+
+    .faq-item {
+      border-radius: 16px;
+      border: 1px solid var(--border-soft);
+      background: radial-gradient(circle at top left, #020617, #020617);
+      padding: 12px 14px;
+      margin-bottom: 10px;
+      box-shadow: 0 16px 45px rgba(15, 23, 42, 0.95);
+    }
+
+    .faq-q {
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .faq-a {
+      font-size: 13px;
+      color: var(--text-soft);
+    }
+
+    .faq-side-card {
+      border-radius: 18px;
+      border: 1px solid rgba(129, 140, 248, 0.9);
+      background: radial-gradient(circle at top left, #1d283a, #020617);
+      padding: 18px;
+      box-shadow: 0 24px 60px rgba(15, 23, 42, 1);
+      font-size: 13px;
+      color: var(--text-soft);
+    }
+
+    .faq-side-card h3 {
+      font-size: 16px;
+      margin-bottom: 8px;
+    }
+
+    .faq-stats-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .faq-stat-pill {
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      font-size: 11px;
+      color: var(--text-soft);
+    }
+
+    @media (max-width: 960px) {
+      #faq .faq-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Apply / Contact */
+
+    #apply .apply-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+      gap: 28px;
+      align-items: flex-start;
+    }
+
+    .apply-copy {
+      font-size: 14px;
+      color: var(--text-soft);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .apply-steps {
+      font-size: 13px;
+      color: var(--text-muted);
+      padding-left: 16px;
+    }
+
+    .apply-steps li {
+      list-style: decimal;
+      margin-bottom: 4px;
+    }
+
+    .apply-guarantee {
+      margin-top: 8px;
+      font-size: 13px;
+      color: var(--success);
+    }
+
+    .apply-email-highlight {
+      margin-top: 8px;
+      font-size: 13px;
+      color: var(--accent-soft);
+    }
+
+    .contact-card {
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(129, 140, 248, 0.9);
+      background: radial-gradient(circle at top left, #1e293b, #020617);
+      padding: 18px 18px 16px;
+      box-shadow: 0 26px 70px rgba(15, 23, 42, 1);
+    }
+
+    .contact-card h3 {
+      font-size: 17px;
+      margin-bottom: 6px;
+    }
+
+    .contact-card p {
+      font-size: 13px;
+      color: var(--text-soft);
+      margin-bottom: 10px;
+    }
+
+    .form-row {
+      margin-bottom: 10px;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 12px;
+      margin-bottom: 4px;
+      color: var(--text-soft);
+    }
+
+    .form-input,
+    .form-textarea,
+    .form-select {
+      width: 100%;
+      border-radius: 10px;
+      border: 1px solid rgba(148, 163, 184, 0.6);
+      background: rgba(15, 23, 42, 0.9);
+      color: var(--text-main);
+      padding: 8px 10px;
+      font-size: 13px;
+      outline: none;
+      transition: border-color var(--transition-fast),
+        box-shadow var(--transition-fast),
+        background var(--transition-fast);
+    }
+
+    .form-input:focus,
+    .form-textarea:focus,
+    .form-select:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 1px rgba(99, 102, 241, 0.5);
+      background: rgba(15, 23, 42, 1);
+    }
+
+    .form-textarea {
+      min-height: 80px;
+      resize: vertical;
+    }
+
+    .form-helper {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .form-footer-note {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 6px;
+    }
+
+    .trust-row {
+      margin-top: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .trust-row span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    @media (max-width: 960px) {
+      #apply .apply-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Footer */
+
+    footer {
+      border-top: 1px solid rgba(148, 163, 184, 0.3);
+      background: rgba(2, 6, 23, 0.98);
+      padding: 22px 0 16px;
+      margin-top: 40px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 2fr 2fr 2fr;
+      gap: 20px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .footer-column h4 {
+      font-size: 14px;
+      margin-bottom: 8px;
+      color: var(--text-soft);
+    }
+
+    .footer-column a {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .footer-column a:hover {
+      color: var(--accent-soft);
+    }
+
+    .footer-brand {
+      font-size: 13px;
+      margin-bottom: 6px;
+    }
+
+    .footer-email {
+      font-size: 12px;
+      color: var(--accent-soft);
+      word-break: break-all;
+    }
+
+    .footer-bottom {
+      margin-top: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .footer-links a {
+      margin-left: 12px;
+    }
+
+    .footer-rating {
+      font-size: 12px;
+      color: #facc15;
+    }
+
+    @media (max-width: 880px) {
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 540px) {
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="loader-ring"></div>
+    <div class="loader-text">
+      Matching you with hidden roles
+      <span class="loader-dot"></span>
+    </div>
+  </div>
+
+  <div class="nav-blur-bg"></div>
+
+  <header>
+    <div class="container">
+      <nav class="navbar">
+        <div class="nav-left">
+          <div class="brand-logo">
+            <img src="lillian.png" alt="Lillian - Reverse Recruiter" />
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">Lillian</span>
+            <span class="brand-tagline">Reverse Recruiter for Senior Talent</span>
+          </div>
+        </div>
+
+        <div class="nav-links">
+          <a href="#hero">Home</a>
+          <a href="#how-it-works">How It Works</a>
+          <a href="#success">Success Stories</a>
+          <a href="#about">About</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#apply">Apply</a>
+        </div>
+
+        <div class="nav-actions">
+          <div class="nav-email">
+            Email: <strong>lillian.reverserecruiter@gmail.com</strong>
+          </div>
+          <button class="btn btn-ghost" onclick="document.getElementById('apply').scrollIntoView({behavior:'smooth'})">
+            Book Free Consultation
+          </button>
+        </div>
+
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span></span>
+        </button>
+      </nav>
+
+      <!-- Mobile menu -->
+      <div class="nav-mobile">
+        <a href="#hero">Home</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#success">Success Stories</a>
+        <a href="#about">About</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#apply">Apply</a>
+        <div class="nav-email">
+          Email: <strong>lillian.reverserecruiter@gmail.com</strong>
+        </div>
+        <button class="btn btn-primary" onclick="document.getElementById('apply').scrollIntoView({behavior:'smooth'})">
+          Book Free Consultation
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="hero">
+      <div class="container">
+        <div class="hero-inner">
+          <div class="hero-left" data-aos="fade-right" data-aos-duration="900">
+            <div class="hero-kicker">
+              <span class="hero-kicker-pill">★</span>
+              <span>Reverse recruiting for $200K to $800K roles</span>
+            </div>
+            <h1 class="hero-title">
+              Land Your Dream <span class="highlight">$200K+</span> Job
+              Without Applying Online.
+            </h1>
+            <p class="hero-subtitle">
+              I personally pitch you to my network of 340+ hiring managers, VPs, and founders at elite companies and
+              high growth startups. No job boards, no ATS, no noise. Just direct access to the hidden job market.
+            </p>
+
+            <div class="hero-bullets">
+              <div class="hero-bullet">
+                <div class="hero-bullet-icon">✓</div>
+                <div>
+                  Average salary increase <strong>$127,000</strong> and 4.2 offers per client in 38 days.
+                </div>
+              </div>
+              <div class="hero-bullet">
+                <div class="hero-bullet-icon">✓</div>
+                <div>
+                  94% of clients accept offers within 90 days at Big Tech, unicorns, or top tier startups.
+                </div>
+              </div>
+              <div class="hero-bullet">
+                <div class="hero-bullet-icon">✓</div>
+                <div>
+                  White glove, done for you placement service for senior professionals earning $150K+.
+                </div>
+              </div>
+              <div class="hero-bullet">
+                <div class="hero-bullet-icon">✓</div>
+                <div>
+                  You never touch an online application. I get you in through trusted referrals.
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-actions">
+              <button class="btn btn-primary"
+                onclick="document.getElementById('apply').scrollIntoView({behavior:'smooth'})">
+                Apply To Work With Me
+              </button>
+              <button class="btn btn-ghost"
+                onclick="document.getElementById('lead-magnet').scrollIntoView({behavior:'smooth'})">
+                View Hidden $200K+ Jobs
+              </button>
+            </div>
+
+            <div class="hero-trust">
+              <span class="hero-stars">★★★★★ 240+ 5 star client reviews</span>
+              <span>Average salary increase <strong>$127K</strong></span>
+              <span class="hero-email">Or contact me directly:
+                <strong>lillian.reverserecruiter@gmail.com</strong></span>
+            </div>
+          </div>
+
+          <div class="hero-right" data-aos="fade-left" data-aos-duration="900">
+            <div class="hero-photo-wrapper">
+              <div class="hero-photo-inner">
+                <img src="lillian.png" alt="Lillian - Reverse Recruiter" />
+              </div>
+              <div class="hero-badge">
+                <span class="hero-badge-label">Clients Placed</span>
+                <span class="hero-badge-value">240+ senior professionals</span>
+                <span class="hero-badge-sub">94 percent success rate in 90 days</span>
+              </div>
+              <div class="hero-pill-bottom">
+                <span class="hero-pill-dot"></span>
+                <span>Live introductions into hidden roles right now</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trusted by -->
+    <section id="trusted">
+      <div class="container">
+        <div class="trusted-inner" data-aos="zoom-in" data-aos-duration="800">
+          <div class="trusted-label">
+            <span class="dot"></span>
+            <span>Trusted by professionals from these companies and more</span>
+          </div>
+          <div class="trusted-logos">
+            <div class="trusted-logo-pill">Google</div>
+            <div class="trusted-logo-pill">Meta</div>
+            <div class="trusted-logo-pill">Amazon</div>
+            <div class="trusted-logo-pill">Microsoft</div>
+            <div class="trusted-logo-pill">Stripe</div>
+            <div class="trusted-logo-pill">Netflix</div>
+            <div class="trusted-logo-pill">Airbnb</div>
+            <div class="trusted-logo-pill">Goldman Sachs</div>
+            <div class="trusted-logo-pill">Tesla</div>
+            <div class="trusted-logo-pill">OpenAI</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problem -->
+    <section id="problem" class="section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <div class="section-kicker">The broken job search</div>
+          <h2 class="section-title">The traditional job search is stacked against you</h2>
+          <p class="section-subtitle">
+            If you are a senior professional, applying through job boards is one of the slowest and least effective
+            ways to get hired. The best roles are filled before they ever hit LinkedIn.
+          </p>
+        </div>
+
+        <div class="problem-grid">
+          <div class="problem-card" data-aos="fade-up" data-aos-delay="50">
+            <div class="problem-icon">🕳️</div>
+            <h3 class="problem-title">The application black hole</h3>
+            <p class="problem-text">
+              You tailor your resume hundreds of times, write custom cover letters, and fight with ATS keyword rules.
+              You apply to 50 to 200 roles and rarely hear back.
+            </p>
+            <p class="problem-bullet">
+              Typical response rate from online applications: 2 to 5 percent.
+            </p>
+            <p class="problem-bullet">
+              When you finally get an interview, you are one of thousands of applicants for one posted role.
+            </p>
+            <p class="problem-highlight">
+              You can be highly qualified and still never get seen by a human.
+            </p>
+          </div>
+
+          <div class="problem-card" data-aos="fade-up" data-aos-delay="120">
+            <div class="problem-icon">👻</div>
+            <h3 class="problem-title">The hidden job market</h3>
+            <p class="problem-text">
+              Around 78 percent of six figure roles are never posted publicly. They are filled quietly through trusted
+              networks, direct referrals, and private recruiter lists.
+            </p>
+            <p class="problem-bullet">
+              By the time a role appears on LinkedIn, the hiring manager often already has one or two preferred
+              candidates.
+            </p>
+            <p class="problem-bullet">
+              The people getting these roles are not always more talented. They are just better connected.
+            </p>
+            <p class="problem-highlight">
+              If you are not inside those networks, you are competing for leftovers.
+            </p>
+          </div>
+
+          <div class="problem-card" data-aos="fade-up" data-aos-delay="190">
+            <div class="problem-icon">💰</div>
+            <h3 class="problem-title">The negotiation gap</h3>
+            <p class="problem-text">
+              Even when you get an offer, most professionals under negotiate. They accept the first number because they
+              are unsure what is possible or they fear losing the offer.
+            </p>
+            <p class="problem-bullet">
+              Most candidates leave $50K to $150K on the table in salary, sign on bonus, and equity.
+            </p>
+            <p class="problem-bullet">
+              Hiring managers expect negotiation. Companies plan for it. You are not being difficult by asking.
+            </p>
+            <p class="problem-highlight">
+              Over a decade, under negotiating can cost you millions of dollars.
+            </p>
+          </div>
+        </div>
+
+        <div class="problem-footer" data-aos="fade-up" data-aos-delay="260">
+          There is a better way. <strong>Instead of applying to jobs, I get jobs to come to you through trusted
+            introductions.</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how-it-works" class="section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <div class="section-kicker">How it works</div>
+          <h2 class="section-title">The 4 step process that gets you hired</h2>
+          <p class="section-subtitle">
+            This is a white glove, done for you placement service. I handle the strategy, outreach, introductions,
+            prep, and negotiation so you can focus on showing up as the strongest version of yourself.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="steps-list">
+            <div class="step-card" data-aos="fade-up" data-aos-delay="60">
+              <div class="step-number">01</div>
+              <div class="step-meta">Week 1</div>
+              <h3 class="step-title">Deep dive strategy session</h3>
+              <p class="step-text">
+                We spend 90 to 120 minutes mapping your background, strengths, and goals so I can position you as the
+                obvious choice for top tier roles.
+              </p>
+              <ul class="step-bullets">
+                <li>Clarify ideal roles, target companies, and compensation.</li>
+                <li>Audit your LinkedIn, resume, and portfolio for senior positioning.</li>
+                <li>Identify what truly differentiates you from other candidates.</li>
+              </ul>
+              <p class="step-highlight">
+                You walk away with a clear target list and positioning strategy so every introduction feels intentional,
+                not random.
+              </p>
+            </div>
+
+            <div class="step-card" data-aos="fade-up" data-aos-delay="130">
+              <div class="step-number">02</div>
+              <div class="step-meta">Weeks 2 to 6</div>
+              <h3 class="step-title">Network activation and warm introductions</h3>
+              <p class="step-text">
+                I pitch you personally to my network of 340+ hiring managers, VPs, founders, and in house recruiters.
+                No job boards. No cold outreach.
+              </p>
+              <ul class="step-bullets">
+                <li>10 to 20 targeted introductions at companies where you are a strong fit.</li>
+                <li>3 to 8 warm conversations per week with actual decision makers.</li>
+                <li>Real time updates in a shared tracker so you always know what is happening.</li>
+              </ul>
+              <p class="step-highlight">
+                You skip the line and go straight to coffee chats and interviews with people who can actually hire you.
+              </p>
+            </div>
+
+            <div class="step-card" data-aos="fade-up" data-aos-delay="200">
+              <div class="step-number">03</div>
+              <div class="step-meta">Weeks 3 to 8</div>
+              <h3 class="step-title">Interview prep with insider coaching</h3>
+              <p class="step-text">
+                For every conversation, I help you prepare using company specific insight so you come across as the
+                strongest, most prepared candidate in the pipeline.
+              </p>
+              <ul class="step-bullets">
+                <li>Custom prep docs with company, team, and interviewer research.</li>
+                <li>Mock interviews and story coaching for behavioral and case rounds.</li>
+                <li>Interview day support so you never feel like you are going in blind.</li>
+              </ul>
+              <p class="step-highlight">
+                You will know what to expect, what to emphasize, and how to stand out in every round.
+              </p>
+            </div>
+
+            <div class="step-card" data-aos="fade-up" data-aos-delay="270">
+              <div class="step-number">04</div>
+              <div class="step-meta">Weeks 6 to 10</div>
+              <h3 class="step-title">Offer strategy and negotiation</h3>
+              <p class="step-text">
+                Once offers arrive, I help you compare them, create leverage, and negotiate for the strongest possible
+                package.
+              </p>
+              <ul class="step-bullets">
+                <li>Compensation benchmarks for your level and market.</li>
+                <li>Negotiation scripts and role plays so you feel confident pushing back.</li>
+                <li>Equity, sign on, bonus, and title negotiation to maximize total value.</li>
+              </ul>
+              <p class="step-highlight">
+                Most clients end up with several offers and a package that is $50K to $200K higher than the original
+                proposal.
+              </p>
+            </div>
+          </div>
+
+          <div class="steps-summary-card" data-aos="fade-left" data-aos-delay="150">
+            <h3>What you can expect</h3>
+            <div class="steps-summary-stats">
+              <span>94% offer rate within 90 days</span>
+              <span>4.2 offers on average per client</span>
+              <span>$127K average salary increase</span>
+            </div>
+            <p class="steps-summary-text">
+              This is not a course, and it is not generic coaching. It is a true partnership with someone who lives
+              inside the hiring ecosystem for senior talent.
+              I handle the heavy lifting so your time is spent in high leverage conversations, not buried in
+              applications.
+            </p>
+            <p class="steps-summary-text">
+              My clients are senior engineers, product leaders, marketers, operators, and executives who value their
+              time and want to be intentional about their next move.
+            </p>
+            <p class="steps-guarantee">
+              If you do not get at least three interviews with companies you are excited about in 90 days, I refund 100
+              percent of your fee.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Success stories -->
+    <section id="success" class="section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <div class="section-kicker">Proof</div>
+          <h2 class="section-title">Real clients with real offers and life changing jumps</h2>
+          <p class="section-subtitle">
+            These are representative examples of the kind of transformations I help senior professionals create. Names
+            and some details are adjusted for privacy, but the numbers are real.
+          </p>
+        </div>
+
+        <div class="cards-grid">
+          <div class="case-card" data-aos="fade-up" data-aos-delay="60">
+            <div class="case-ribbon">Meta layoff to Head of Product</div>
+            <div class="case-header">
+              <div class="case-avatar">S</div>
+              <div>
+                <div class="case-name">Sarah C.</div>
+                <div class="case-role">Senior PM at Meta to Head of Product</div>
+              </div>
+            </div>
+            <div class="case-tag">Product leadership</div>
+            <p class="case-result">
+              Laid off from Meta, stuck in a 4 month job search with little traction. In 28 days with me she closed 3
+              serious offers from AI startups.
+            </p>
+            <p class="case-comp">
+              Accepted: Head of Product at Series B AI startup at <strong>$425K total comp</strong>
+              (salary, equity, and sign on).
+            </p>
+            <p class="case-metrics">
+              +$178K vs prior comp · 3 offers in 4 weeks · Role was never posted publicly.
+            </p>
+            <p class="case-quote">
+              "I wasted months applying online. Lillian used her network to get me into rooms I never would have
+              accessed. I did not fill out a single application for the role I accepted."
+            </p>
+            <div class="case-stars">★★★★★</div>
+          </div>
+
+          <div class="case-card" data-aos="fade-up" data-aos-delay="130">
+            <div class="case-ribbon">Senior to Staff engineer</div>
+            <div class="case-header">
+              <div class="case-avatar">M</div>
+              <div>
+                <div class="case-name">Marcus J.</div>
+                <div class="case-role">Senior Engineer to Staff Engineer</div>
+              </div>
+            </div>
+            <div class="case-tag">Engineering</div>
+            <p class="case-result">
+              Wanted a Staff title but kept losing out in final rounds. We rebuilt his portfolio around technical
+              leadership and got him in front of engineering driven companies.
+            </p>
+            <p class="case-comp">
+              Accepted: Staff Engineer at late stage fintech at <strong>$380K+</strong> total comp plus equity valued
+              in the low seven figures.
+            </p>
+            <p class="case-metrics">
+              +$165K vs previous role · 2 final rounds turned into 3 offers · Role never posted on job boards.
+            </p>
+            <p class="case-quote">
+              "I thought I was not Staff level. I learned I was just interviewing the wrong way at the wrong companies.
+              Lillian changed that and my income followed."
+            </p>
+            <div class="case-stars">★★★★★</div>
+          </div>
+
+          <div class="case-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="case-ribbon">Director to VP marketing</div>
+            <div class="case-header">
+              <div class="case-avatar">J</div>
+              <div>
+                <div class="case-name">Jennifer P.</div>
+                <div class="case-role">Director of Marketing to VP of Marketing</div>
+              </div>
+            </div>
+            <div class="case-tag">Marketing</div>
+            <p class="case-result">
+              Stuck at Director level for 3 years. Wanted an actual seat at the table. We focused on executive
+              presence, positioning her as a strategic revenue leader.
+            </p>
+            <p class="case-comp">
+              Accepted: VP Marketing at Series C healthtech at <strong>$310K total comp</strong> with meaningful
+              equity.
+            </p>
+            <p class="case-metrics">
+              +$135K increase · 2 competing offers · CEO accelerated the hire after meeting her.
+            </p>
+            <p class="case-quote">
+              "This was not just about a title. It was about being in rooms where my work actually shaped the
+              strategy. The money followed once I was in the right role."
+            </p>
+            <div class="case-stars">★★★★★</div>
+          </div>
+
+          <div class="case-card" data-aos="fade-up" data-aos-delay="260">
+            <div class="case-ribbon">Big 4 to unicorn</div>
+            <div class="case-header">
+              <div class="case-avatar">D</div>
+              <div>
+                <div class="case-name">David R.</div>
+                <div class="case-role">Consultant to Head of Operations</div>
+              </div>
+            </div>
+            <div class="case-tag">Operations</div>
+            <p class="case-result">
+              Big 4 consultant viewed as "too corporate" for startups. We reframed his experience as building 0 to 1
+              systems and matched him with founders who valued that.
+            </p>
+            <p class="case-comp">
+              Accepted: Head of Operations at Series C ecommerce unicorn at <strong>$290K total cash</strong> plus
+              equity.
+            </p>
+            <p class="case-metrics">
+              +$105K vs consulting · Moved from slides to owning execution · Equity upside in a rocket ship company.
+            </p>
+            <p class="case-quote">
+              "I finally feel like I am building something real instead of just advising from the sidelines."
+            </p>
+            <div class="case-stars">★★★★★</div>
+          </div>
+
+          <div class="case-card" data-aos="fade-up" data-aos-delay="320">
+            <div class="case-ribbon">Corporate to startup CFO</div>
+            <div class="case-header">
+              <div class="case-avatar">P</div>
+              <div>
+                <div class="case-name">Priya S.</div>
+                <div class="case-role">Finance Director to Startup CFO</div>
+              </div>
+            </div>
+            <div class="case-tag">Finance</div>
+            <p class="case-result">
+              Corporate finance leader who wanted a seat at the startup table. We targeted founders ready to
+              professionalize finance and comfortable granting real equity.
+            </p>
+            <p class="case-comp">
+              Accepted: CFO at Series A fintech at <strong>$210K cash</strong> plus <strong>1.2 percent equity</strong>
+              with 7 figure upside if the company hits plan.
+            </p>
+            <p class="case-metrics">
+              Built finance org from scratch · Direct report to CEO · First executive finance hire.
+            </p>
+            <p class="case-quote">
+              "The equity structure Lillian negotiated for me is what will change my family's life, not just the base
+              salary."
+            </p>
+            <div class="case-stars">★★★★★</div>
+          </div>
+
+          <div class="case-card" data-aos="fade-up" data-aos-delay="380">
+            <div class="case-ribbon">AE to VP sales</div>
+            <div class="case-header">
+              <div class="case-avatar">A</div>
+              <div>
+                <div class="case-name">Alex T.</div>
+                <div class="case-role">Top AE to VP of Sales</div>
+              </div>
+            </div>
+            <div class="case-tag">Sales</div>
+            <p class="case-result">
+              Consistent 150 to 200 percent quota crusher who could not get promoted internally. We repositioned him as
+              a revenue architect and matched him with CEOs who needed a builder.
+            </p>
+            <p class="case-comp">
+              Accepted: VP Sales at Series C SaaS company at <strong>$420K OTE</strong> plus equity.
+            </p>
+            <p class="case-metrics">
+              +$195K vs prior role · Now leading a team of 15 reps · Clear path to CRO.
+            </p>
+            <p class="case-quote">
+              "I went from being a number on a leaderboard to owning the entire revenue strategy for a fast growing
+              company."
+            </p>
+            <div class="case-stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <div class="section-kicker">About Lillian</div>
+          <h2 class="section-title">Your inside agent in the hidden job market</h2>
+          <p class="section-subtitle">
+            I take the executive search playbook used for C level hiring and make it available to high performing
+            professionals who want meaningful roles, not just another job.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text" data-aos="fade-right">
+            <p>
+              I started my career in executive search placing C suite leaders into Fortune 500 companies. The work was
+              interesting and the fees were high, but there was a gap that bothered me.
+            </p>
+            <p>
+              The only people who got this level of white glove support were already VPs and above. Meanwhile, brilliant
+              senior professionals were burning out on job boards, sending hundreds of applications into the void.
+            </p>
+            <p>
+              I watched friends get laid off from elite companies and struggle for months despite world class
+              experience. They were not doing anything wrong. They were just locked out of networks that lived behind
+              closed doors.
+            </p>
+            <p class="about-highlight">
+              So I flipped the model. Instead of being paid by companies to find candidates, I get paid by candidates to
+              place them at dream companies.
+            </p>
+            <p>
+              Today, I partner with a small number of senior professionals each month and act as their agent. I tap into
+              my relationships with more than 340 hiring managers, VPs, founders, and executive recruiters to open
+              doors my clients could not open alone.
+            </p>
+
+            <div class="about-stats">
+              <div class="about-stat">
+                <strong>240+ placements</strong><br />
+                Senior hires into Big Tech and high growth startups.
+              </div>
+              <div class="about-stat">
+                <strong>$31M+ negotiated</strong><br />
+                Additional total compensation secured for my clients.
+              </div>
+              <div class="about-stat">
+                <strong>94% success rate</strong><br />
+                Clients who sign an offer in 90 days or less.
+              </div>
+              <div class="about-stat">
+                <strong>$127K average lift</strong><br />
+                Typical increase in yearly compensation.
+              </div>
+            </div>
+
+            <p>
+              When you work with me, you are not buying a course or a set of templates. You are getting a strategic
+              partner who knows how hiring decisions really get made at the top of the market.
+            </p>
+            <p class="about-highlight">
+              My only goal is to get you into the right room, with the right people, for the right role at the right
+              number.
+            </p>
+            <p>
+              If you are ready to treat your career like a high leverage asset instead of a series of random moves, we
+              should talk.
+            </p>
+            <p>- Lillian</p>
+          </div>
+
+          <div class="about-photo" data-aos="fade-left" data-aos-delay="100">
+            <div class="about-photo-frame">
+              <div class="about-photo-inner">
+                <img src="lillian.png" alt="Lillian - Reverse Recruiter Portrait" />
+              </div>
+              <div class="about-caption">
+                <span><strong>Lillian</strong> · Reverse Recruiter</span>
+                <span>Based in San Francisco, working with clients worldwide</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lead magnet -->
+    <section id="lead-magnet" class="section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <div class="section-kicker">Hidden jobs</div>
+          <h2 class="section-title">Get my private list of 50 hidden $200K to $800K roles</h2>
+          <p class="section-subtitle">
+            These are real senior roles I see through my network that never hit LinkedIn. Get a sample of the
+            opportunities that exist in the hidden market and how I connect clients to them.
+          </p>
+        </div>
+
+        <div class="apply-grid">
+          <div class="apply-copy" data-aos="fade-right">
+            <p>
+              Each week I update a curated list of senior roles at Big Tech, unicorns, and high growth startups. These
+              are opportunities I learn about directly from hiring managers, founders, and in house recruiters.
+            </p>
+            <p>
+              The list typically includes Head of Product, Staff and Principal Engineering, VP Marketing, Head of
+              Operations, Director and VP of Data, and senior finance roles with serious equity upside.
+            </p>
+            <ul class="apply-steps">
+              <li>50+ roles with target compensation from $200K to $800K.</li>
+              <li>Company stage, funding, and team size for context.</li>
+              <li>Why each role exists and what problem it is meant to solve.</li>
+              <li>Suggestions for how I would position a client for that opportunity.</li>
+            </ul>
+            <p class="apply-guarantee">
+              This list is free. It gives you a clear window into the quality of roles I place clients into and the kind
+              of opportunities that exist beyond job boards.
+            </p>
+            <p class="apply-email-highlight">
+              To get the full list and weekly updates, simply contact me and mention "Hidden Jobs List" or include that
+              in your message through the form below.
+            </p>
+          </div>
+
+          <div class="contact-card" data-aos="fade-left" data-aos-delay="100">
+            <h3>Get in touch directly</h3>
+            <p>
+              Ready to explore working together or want access to the hidden jobs list? Share a few details and this
+              will go directly to my inbox. I personally review every message.
+            </p>
+
+            <form action="https://formspree.io/f/mzdjoqrl" method="POST">
+              <div class="form-row">
+                <label class="form-label" for="name">Full name</label>
+                <input class="form-input" type="text" id="name" name="name" required />
+              </div>
+              <div class="form-row">
+                <label class="form-label" for="email">Email address</label>
+                <input class="form-input" type="email" id="email" name="email" required />
+                <div class="form-helper">
+                  Please use the same email you want me to reply to.
+                </div>
+              </div>
+              <div class="form-row">
+                <label class="form-label" for="role">Current role and company</label>
+                <input class="form-input" type="text" id="role" name="current_role" placeholder="Example: Senior PM at Stripe" />
+              </div>
+              <div class="form-row">
+                <label class="form-label" for="linkedin">LinkedIn profile URL</label>
+                <input class="form-input" type="url" id="linkedin" name="linkedin"
+                  placeholder="https://www.linkedin.com/in/your-profile" />
+              </div>
+              <div class="form-row">
+                <label class="form-label" for="message">How can I help?</label>
+                <textarea class="form-textarea" id="message" name="message" required
+                  placeholder="Share your goals, target roles, and whether you want the hidden jobs list."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 4px;">
+                Send Message To Lillian
+              </button>
+
+              <div class="form-footer-note">
+                This form is powered by Formspree and delivers straight to my inbox at
+                <strong>lillian.reverserecruiter@gmail.com</strong>.
+              </div>
+
+              <div class="trust-row">
+                <span>🔒 Your information is private and confidential.</span>
+                <span>⭐ 5 star rated by 240+ clients.</span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <div class="section-kicker">Investment</div>
+          <h2 class="section-title">Choose the partnership level that fits you best</h2>
+          <p class="section-subtitle">
+            You are not buying hours or templates. You are investing in an outcome: your next dream role and the income
+            it unlocks over the coming years.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="pricing-card primary" data-aos="fade-up" data-aos-delay="80">
+            <div class="pricing-badge">Most popular</div>
+            <div class="pricing-name">Full Service Placement</div>
+            <div class="pricing-price">$15,000</div>
+            <div class="pricing-meta">
+              Or 10 percent of first year salary, whichever is greater. Designed for senior professionals making
+              $150K+.
+            </div>
+            <ul class="pricing-list">
+              <li>90 day, done for you search and placement partnership.</li>
+              <li>Deep dive strategy, positioning, and target list.</li>
+              <li>10 to 20 warm introductions to hiring managers and founders.</li>
+              <li>Unlimited interview prep and mock interviews.</li>
+              <li>Offer comparison, strategy, and negotiation support.</li>
+              <li>Real time updates and support throughout your search.</li>
+            </ul>
+            <div class="pricing-bottom">
+              <span><strong>Guarantee:</strong> At least 3 interviews with companies you are excited about in 90 days or
+                your fee is refunded.</span>
+              <span><strong>Best for:</strong> Senior engineers, PMs, marketers, operators, data leaders, and senior
+                ICs ready to level up.</span>
+            </div>
+            <div class="pricing-cta">
+              <button class="btn btn-primary" style="width: 100%;"
+                onclick="document.getElementById('apply').scrollIntoView({behavior:'smooth'})">
+                Apply For Full Service Placement
+              </button>
+            </div>
+          </div>
+
+          <div class="pricing-card" data-aos="fade-up" data-aos-delay="150">
+            <div class="pricing-name">Executive Placement</div>
+            <div class="pricing-price">$25,000 to $50,000</div>
+            <div class="pricing-meta">
+              Or 15 percent of first year compensation. For VP, SVP, C level, and executive roles with $300K+ packages.
+            </div>
+            <ul class="pricing-list">
+              <li>120 day engagement tailored to complex executive searches.</li>
+              <li>Board and investor introductions for C suite candidates.</li>
+              <li>Executive presence and stakeholder strategy coaching.</li>
+              <li>Advanced equity and complex package negotiation.</li>
+              <li>90 day onboarding and influence plan support.</li>
+            </ul>
+            <div class="pricing-bottom">
+              <span><strong>Best for:</strong> VP and C level leaders targeting high impact roles with significant
+                equity and responsibility.</span>
+            </div>
+            <div class="pricing-cta">
+              <button class="btn btn-ghost" style="width: 100%;"
+                onclick="document.getElementById('apply').scrollIntoView({behavior:'smooth'})">
+                Schedule Executive Consultation
+              </button>
+            </div>
+          </div>
+
+          <div class="pricing-card" data-aos="fade-up" data-aos-delay="220">
+            <div class="pricing-name">DIY Accelerator</div>
+            <div class="pricing-price">$5,000</div>
+            <div class="pricing-meta">
+              For self starters who want strategy and structure but will lead their own outreach and negotiation.
+            </div>
+            <ul class="pricing-list">
+              <li>90 minute strategy call and custom target company list.</li>
+              <li>Written feedback on LinkedIn and resume.</li>
+              <li>Outreach scripts and messaging templates.</li>
+              <li>Interview prep guides and frameworks.</li>
+              <li>30 days of email support for questions.</li>
+            </ul>
+            <div class="pricing-bottom">
+              <span><strong>Best for:</strong> Senior professionals with solid networks who want direction but not full
+                service placement.</span>
+            </div>
+            <div class="pricing-cta">
+              <button class="btn btn-ghost" style="width: 100%;"
+                onclick="document.getElementById('apply').scrollIntoView({behavior:'smooth'})">
+                Apply For DIY Accelerator
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <div class="section-kicker">FAQ</div>
+          <h2 class="section-title">Questions senior professionals ask before working with me</h2>
+          <p class="section-subtitle">
+            You should be thoughtful and skeptical about who you trust with your career. These answers will help you see
+            if we are a strong match.
+          </p>
+        </div>
+
+        <div class="faq-grid">
+          <div>
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="50">
+              <div class="faq-q">How are you different from a normal recruiter?</div>
+              <div class="faq-a">
+                Most recruiters are paid by companies. Their client is the employer and their goal is to close open
+                roles quickly. They often juggle dozens of mandates at once.
+                I am paid by you. My client is the candidate. I only take a small number of people at a time and focus
+                completely on placing them into excellent, high leverage roles.
+              </div>
+            </div>
+
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="90">
+              <div class="faq-q">Do you guarantee I will get hired?</div>
+              <div class="faq-a">
+                No one can ethically guarantee a specific role, but I do stand fully behind the quality of my process
+                and network. If you do not receive at least three interviews with companies you are excited about within
+                90 days, I refund 100 percent of your fee.
+                In practice, 94 percent of clients accept an offer within that timeframe.
+              </div>
+            </div>
+
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="130">
+              <div class="faq-q">Do I need to quit my job before we work together?</div>
+              <div class="faq-a">
+                Not at all. Most clients are employed while we partner. We design your process to be discreet and
+                respectful of your time. Calls are scheduled around your calendar. Your current employer never sees
+                your activity.
+              </div>
+            </div>
+
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="170">
+              <div class="faq-q">How much time will this take from me each week?</div>
+              <div class="faq-a">
+                Typically 2 to 3 hours per week for coffee chats and early conversations, and 5 to 10 hours in weeks
+                when you are deep into multiple interview loops. I handle research, outreach, and logistics so you can
+                focus on high impact conversations.
+              </div>
+            </div>
+
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="210">
+              <div class="faq-q">Can you work with me if I am outside the United States?</div>
+              <div class="faq-a">
+                Yes, as long as your target roles are at companies willing to hire or sponsor internationally. Many of
+                my clients are based in Canada, the United Kingdom, Europe, or Asia but want remote or United States
+                based roles.
+              </div>
+            </div>
+
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="250">
+              <div class="faq-q">What if I am already in interview processes when we start?</div>
+              <div class="faq-a">
+                That is a great time to bring me in. I can help you prepare for upcoming rounds, increase your leverage
+                by adding more opportunities to your pipeline, and negotiate whatever offers you already have on the
+                table.
+              </div>
+            </div>
+
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="290">
+              <div class="faq-q">Do you work with people who want to change careers completely?</div>
+              <div class="faq-a">
+                If you are making a strategic pivot that builds on your existing experience, yes. For example,
+                consulting to product, finance to startup CFO, or Big Tech to startup leadership.
+                If you are switching into a brand new field where you have no background yet, you will likely need
+                education and experience first before my services make sense.
+              </div>
+            </div>
+
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="330">
+              <div class="faq-q">How do payment plans work?</div>
+              <div class="faq-a">
+                You can pay in full, split your fee into two monthly payments, or choose a lower upfront fee with a
+                success fee that is a percentage of your first year compensation.
+                We will decide on a structure that is fair for both of us based on your situation and goals.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-side-card" data-aos="fade-left" data-aos-delay="140">
+            <h3>Who gets the strongest results with me</h3>
+            <p>
+              My best clients share a few traits. They are already strong performers, hungry for growth, and ready to
+              take ownership of their trajectory with the right partner in their corner.
+            </p>
+            <ul class="step-bullets" style="margin-bottom: 8px;">
+              <li>They currently earn $150K+ and want a step change, not just a small raise.</li>
+              <li>They have at least 5 years of experience in a high demand field.</li>
+              <li>They are willing to be transparent about their goals, strengths, and gaps.</li>
+              <li>They are open to feedback and ready to do the work in interviews.</li>
+            </ul>
+            <p>
+              If that sounds like you, there is a very good chance we can create something powerful together.
+            </p>
+            <div class="faq-stats-row">
+              <div class="faq-stat-pill">94% hire rate in 90 days</div>
+              <div class="faq-stat-pill">$127K average lift</div>
+              <div class="faq-stat-pill">240+ senior placements</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Apply -->
+    <section id="apply" class="section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <div class="section-kicker">Next step</div>
+          <h2 class="section-title">Ready to explore working together?</h2>
+          <p class="section-subtitle">
+            I only take on 5 new full service clients per month so that I can give each search the attention it
+            deserves. If you are serious about your next move, start by sharing a bit about yourself.
+          </p>
+        </div>
+
+        <div class="apply-grid">
+          <div class="apply-copy" data-aos="fade-right">
+            <p>
+              My process starts with a short application and a 30 minute consultation. This is a genuine conversation,
+              not a sales script. The goal is to understand your situation and see if I am the right partner for you.
+            </p>
+            <ol class="apply-steps">
+              <li>Submit your details using the contact form above or by emailing me directly.</li>
+              <li>I review your background, LinkedIn, and goals within 48 hours.</li>
+              <li>If it is a fit, we schedule a complimentary strategy call.</li>
+              <li>We decide together if full service placement or another option is right for you.</li>
+            </ol>
+            <p class="apply-guarantee">
+              If I do not believe I can deliver a meaningful result for you, I will be direct and honest about that and
+              will not take you on as a client.
+            </p>
+            <p class="apply-email-highlight">
+              You can always reach me directly at
+              <strong>lillian.reverserecruiter@gmail.com</strong>.
+              I personally read and respond to every serious inquiry.
+            </p>
+            <div style="margin-top: 16px; display: flex; align-items: center; gap: 12px;">
+              <div class="brand-logo">
+                <img src="lillian.png" alt="Lillian - Reverse Recruiter" />
+              </div>
+              <div style="font-size: 13px; color: var(--text-soft);">
+                "Your career is the most valuable asset you own. Treat it with the same care you would give to any
+                major investment decision."
+                <br />
+                <strong>- Lillian</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-card" data-aos="fade-left" data-aos-delay="120">
+            <h3>Quick contact</h3>
+            <p>
+              If you prefer, you can also use this form as an application. The more context you provide, the more
+              helpful I can be on our first call.
+            </p>
+
+            <form action="https://formspree.io/f/mzdjoqrl" method="POST">
+              <div class="form-row">
+                <label class="form-label" for="name2">Full name</label>
+                <input class="form-input" type="text" id="name2" name="name" required />
+              </div>
+              <div class="form-row">
+                <label class="form-label" for="email2">Email address</label>
+                <input class="form-input" type="email" id="email2" name="email" required />
+              </div>
+              <div class="form-row">
+                <label class="form-label" for="comp2">Current compensation (approximate)</label>
+                <input class="form-input" type="text" id="comp2" name="current_comp"
+                  placeholder="Example: $185K base, $35K bonus, equity" />
+              </div>
+              <div class="form-row">
+                <label class="form-label" for="target2">Target roles and companies</label>
+                <input class="form-input" type="text" id="target2" name="target"
+                  placeholder="Example: Staff engineer at Stripe or similar" />
+              </div>
+              <div class="form-row">
+                <label class="form-label" for="msg2">Tell me about your situation</label>
+                <textarea class="form-textarea" id="msg2" name="message" required
+                  placeholder="Share what is going on, what you want next, and any timing constraints."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 4px;">
+                Submit Application To Lillian
+              </button>
+
+              <div class="form-footer-note">
+                By submitting, you agree to be contacted at the email you provide. Your message is delivered securely
+                via Formspree to my inbox.
+              </div>
+            </form>
+
+            <div class="trust-row">
+              <span>✅ 5 new full service clients per month maximum.</span>
+              <span>⭐ 5 star rated by 240+ senior professionals.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-column">
+          <div class="footer-brand">
+            <strong>Lillian | Reverse Recruiter</strong>
+          </div>
+          <p>
+            Helping senior professionals land high impact, high paying roles at elite companies without touching job
+            boards.
+          </p>
+          <div class="footer-email">
+            Email: <strong>lillian.reverserecruiter@gmail.com</strong>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h4>Navigate</h4>
+          <a href="#hero">Home</a>
+          <a href="#how-it-works">How It Works</a>
+          <a href="#success">Success Stories</a>
+          <a href="#about">About</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#apply">Apply</a>
+        </div>
+        <div class="footer-column">
+          <h4>Work with me</h4>
+          <a href="#pricing">Full Service Placement</a>
+          <a href="#pricing">Executive Placement</a>
+          <a href="#pricing">DIY Accelerator</a>
+          <a href="#lead-magnet">Hidden Jobs List</a>
+        </div>
+        <div class="footer-column">
+          <h4>Contact</h4>
+          <p>Direct email:</p>
+          <div class="footer-email">
+            <strong>lillian.reverserecruiter@gmail.com</strong>
+          </div>
+          <p style="margin-top: 6px;">
+            Typical response time: within 48 hours.
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          © 2025 Lillian Reverse Recruiter. All rights reserved.
+        </div>
+        <div class="footer-links">
+          <a href="#hero">Privacy Policy</a>
+          <a href="#hero">Terms</a>
+          <a href="#hero">Disclaimer</a>
+        </div>
+        <div class="footer-rating">
+          ★★★★★ Trusted by 240+ senior professionals
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    // Preloader
+    window.addEventListener("load", function () {
+      setTimeout(function () {
+        document.getElementById("preloader").classList.add("hidden");
+      }, 700);
+    });
+
+    // AOS init
+    AOS.init({
+      once: true,
+      duration: 700,
+      easing: "ease-out-cubic"
+    });
+
+    // Mobile nav toggle
+    const navToggle = document.querySelector(".nav-toggle");
+    const body = document.body;
+
+    navToggle.addEventListener("click", function () {
+      navToggle.classList.toggle("open");
+      body.classList.toggle("nav-mobile-open");
+    });
+
+    // Close mobile nav on link click
+    document.querySelectorAll(".nav-mobile a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        navToggle.classList.remove("open");
+        body.classList.remove("nav-mobile-open");
+      });
+    });
+  </script>
+</body>
+</html>
+```
